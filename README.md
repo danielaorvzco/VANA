@@ -4,7 +4,7 @@ Aplicación web para registrar y dar seguimiento a hábitos.
 ## Capturas
 
 ### Incio
-![Pantalla de incio](Capturas vana/incicio.png)
+![Pantalla de incio](Capturas vana/Incicio.png)
 
 ### Inicio de sesión
 ![Pantalla para iniciar sesión](capturas vana/ingresar.png)
