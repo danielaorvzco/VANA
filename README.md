@@ -3,17 +3,20 @@
 Aplicación web para registrar y dar seguimiento a hábitos.
 ## Capturas
 
-### Incio
-![Pantalla de incio](Capturas vana/Incicio.png)
+### Inicio
+![Pantalla de inicio](Capturas%20vana/Inicio.png)
 
 ### Inicio de sesión
-![Pantalla para iniciar sesión](capturas vana/ingresar.png)
+![Pantalla para iniciar sesión](Capturas%20vana/Ingresar.png)
 
 ### Mis hábitos
-![Registro y lista de hábitos](capturas vana/CRUD Habitos.png)
+![Registro y lista de hábitos](Capturas%20vana/CRUD%20Habitos.png)
 
 ### Progreso
-![Historial y avance de los hábitos](capturas vana/Historial.png)(capturas vana/Progreso.png)
+![Avance de los hábitos](Capturas%20vana/Progreso.png)
+
+### Historial
+![Historial de actividad](Capturas%20vana/Historial.png)
 
 ## Funciones
 - Registro e inicio de sesión
