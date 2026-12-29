@@ -12,11 +12,11 @@ Aplicación web para registrar y dar seguimiento a hábitos.
 ### Mis hábitos
 ![Registro y lista de hábitos](Capturas%20vana/CRUD%20Habitos.png)
 
-### Progreso
-![Avance de los hábitos](Capturas%20vana/Progreso.png)
-
 ### Historial
 ![Historial de actividad](Capturas%20vana/Historial.png)
+
+### Progreso
+![Avance de los hábitos](Capturas%20vana/Progreso.png)
 
 ## Funciones
 - Registro e inicio de sesión
