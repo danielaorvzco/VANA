@@ -1,6 +1,19 @@
 # VANA 🌟
 
 Aplicación web para registrar y dar seguimiento a hábitos.
+## Capturas
+
+### Incio
+![Pantalla de incio](capturas vana/incicio.png)
+
+### Inicio de sesión
+![Pantalla para iniciar sesión](capturas vana/ingresar.png)
+
+### Mis hábitos
+![Registro y lista de hábitos](capturas vana/CRUD Habitos.png)
+
+### Progreso
+![Historial y avance de los hábitos](capturas vana/Historial.png)(capturas vana/Progreso.png)
 
 ## Funciones
 - Registro e inicio de sesión
